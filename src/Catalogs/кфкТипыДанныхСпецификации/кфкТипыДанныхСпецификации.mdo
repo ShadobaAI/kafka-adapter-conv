@@ -257,13 +257,13 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="a088ebb8-45f9-451e-91b5-ba93b5f8c99b">
-    <name>Устарело</name>
+  <attributes uuid="e5060ee9-f578-4d99-8a5a-92f9049062f7">
+    <name>РазрешенNull</name>
     <synonym>
       <key>ru</key>
-      <value>Устарело</value>
+      <value>Разрешен null</value>
     </synonym>
-    <comment>deprecated</comment>
+    <comment>nullable/type:null</comment>
     <type>
       <types>Boolean</types>
     </type>
@@ -280,6 +280,24 @@
       <value>Обязательное</value>
     </synonym>
     <comment>required</comment>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue">
+      <value>true</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a088ebb8-45f9-451e-91b5-ba93b5f8c99b">
+    <name>Устарело</name>
+    <synonym>
+      <key>ru</key>
+      <value>Устарело</value>
+    </synonym>
+    <comment>deprecated</comment>
     <type>
       <types>Boolean</types>
     </type>
